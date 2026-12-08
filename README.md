@@ -3,7 +3,7 @@ RR Enterprise Asset Management Pro (RR-EAM PRO) — Production-ready, AI-augment
 
 <div align="center">
   <p><strong>AI-POWERED ENTERPRISE ASSET LIFECYCLE, PREDICTIVE MAINTENANCE &amp; MULTI-LLM SUITE</strong></p>
-  <img src="Designer_3.png" alt="RR Enterprise Asset Management Pro Logo" width="210" />
+  <img src="Designer_Orange.png" alt="RR Enterprise Asset Management Pro Logo" width="210" />
   <h1>RR Enterprise Asset Management Pro (RR-EAM PRO)</h1>
   <p><strong>Comprehensive End-User Manual, AI Maintenance Copilot Guide &amp; Multi-LLM Connector Documentation</strong></p>
   <p>
@@ -235,24 +235,7 @@ The Work Orders module tracks maintenance execution across four SLA tiers—**P1
 - **Straight-Line Depreciation Ledger:** Under the **CapEx & Depreciation** tab, RR-EAM PRO calculates Annual Depreciation (`Acquisition Cost / Useful Life`) and current Net Book Value (`NBV`) for every registered asset.
 - **One-Click CSV Audit Exports:** Export both the complete Asset Registry (including `NBV` and `Health %`) and the Work Order Ledger to CSV files for Excel pivot modeling, Power BI dashboards, or financial audits.
 
-### 8.2 Multi-Industry Deployment Gallery
-
-<p align="center">
-  <img src="Ford-Rouge-Electric-Vehicle-Center.jpg" alt="EV Manufacturing Robotic Assembly Line" width="700" /><br/>
-  <em>Figure 8.1: EV manufacturing robotic assembly line tracked in RR-EAM PRO.</em>
-</p>
-
-<p align="center">
-  <img src="ult-solution-mobile-banner.jpeg" alt="High-Voltage Power Transmission Grid Infrastructure" width="680" /><br/>
-  <em>Figure 8.2: High-voltage power transmission grid infrastructure managed via RR-EAM PRO field workflows.</em>
-</p>
-
-<p align="center">
-  <img src="MAS_9_2_2.jpg" alt="Enterprise Data Center Clusters and Cooling Systems" width="700" /><br/>
-  <em>Figure 8.3: Mission-critical enterprise data center clusters and cooling systems monitored in RR-EAM PRO.</em>
-</p>
-
-### 8.3 About the Creator & Technical Support Contact
+### 8.2 About the Creator & Technical Support Contact
 
 **RR Enterprise Asset Management Pro (RR-EAM PRO)** was conceived, architected, and developed by **Ravi Kumar Rajapudi** to deliver modern AI-assisted asset reliability and multi-LLM connectivity in a fast, intuitive web platform.
 
